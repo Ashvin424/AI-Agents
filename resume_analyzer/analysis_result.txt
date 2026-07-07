@@ -1,0 +1,19 @@
+STRENGTHS:
+- Strong focus on modern, industry-standard mobile development tech stack (Kotlin, Jetpack Compose).
+- Clear alignment between projects and full-stack technical capabilities.
+- Concise and professional summary that effectively highlights relevant skills.
+
+WEAKNESSES:
+- Lack of quantifiable metrics or data (e.g., app performance gains or user metrics) to demonstrate project impact.
+- Incomplete placeholder information (email, phone, GitHub) prevents immediate verification.
+- "Additional Experience" section is weak and focuses on participation rather than achieved results or work history.
+
+SUGGESTIONS:
+- Quantify project results using the "X achieved by Y, measured by Z" formula to demonstrate actual impact.
+- Replace the "Additional Experience" section with internships, freelance work, or Open Source contributions to show practical application.
+- Remove references to GATE examination prep, as it is academic and does not contribute to professional software engineering value.
+
+SCORE: 6/10
+
+REASON FOR SCORE:
+The resume establishes a solid technical foundation, but it lacks the depth, professional experience, and quantifiable achievements necessary to stand out in a competitive tech job market.
